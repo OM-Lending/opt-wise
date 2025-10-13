@@ -110,7 +110,7 @@ const Navigation = () => {
         <Container>
           <Navbar.Brand as={Link} to="/" style={navbarStyles.brand}>
             <img
-              src={`${process.env.PUBLIC_URL}/OptLogo.png`}
+              src={`${process.env.PUBLIC_URL}/OptLogo.svg`}
               alt="Optwise Group Logo"
               style={navbarStyles.logo}
               className="d-inline-block align-top"
