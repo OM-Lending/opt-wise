@@ -292,7 +292,7 @@ const Contact = () => {
             >
               <Card style={professionalStyles.infoCard}>
                 <h3 style={professionalStyles.infoTitle}>
-                  Optwise Group Office
+                  Optwise Office
                 </h3>
                 <div style={professionalStyles.infoText}>
                   <strong>Address:</strong>
