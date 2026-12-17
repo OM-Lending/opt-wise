@@ -86,7 +86,7 @@ const Footer = () => {
               <p style={footerStyles.text}>
                 Australia's premier investment firm specializing in fiduciary
                 and administration services. We deliver exceptional returns
-                through strategic asset management.<br>
+                through strategic asset management.<br />
                 ABN: 94 636 441 051
               </p>
             </Col>
