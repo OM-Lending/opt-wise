@@ -82,11 +82,12 @@ const Footer = () => {
           <Row>
             {/* Company Info */}
             <Col md={4} className="mb-4">
-              <h5 style={footerStyles.sectionTitle}>Optwise Group</h5>
+              <h5 style={footerStyles.sectionTitle}>OPTWISE INTERNATIONAL INVESTMENT GROUP PTY LTD</h5>
               <p style={footerStyles.text}>
                 Australia's premier investment firm specializing in fiduciary
                 and administration services. We deliver exceptional returns
-                through strategic asset management.
+                through strategic asset management.<br>
+                ABN: 94 636 441 051
               </p>
             </Col>
 
@@ -177,8 +178,7 @@ const Footer = () => {
             <Col>
               <div style={footerStyles.copyright}>
                 <p style={{ margin: 0 }}>
-                  © {new Date().getFullYear()} Optwise Group. All Rights
-                  Reserved.
+                  © {new Date().getFullYear()} OPTWISE INTERNATIONAL INVESTMENT GROUP PTY LTD. All Rights Reserved.
                 </p>
               </div>
             </Col>
