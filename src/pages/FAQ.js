@@ -94,17 +94,17 @@ const FAQ = () => {
 
   const faqs = [
     {
-      question: "What types of investment does Optwise Group invest in?",
+      question: "What types of investment does Optwise invest in?",
       answer:
         "We specialize in stocks, bonds, and exchange-traded funds (ETFs), focusing on high-performing assets that deliver strong, consistent returns for our investors. Our diversified portfolio approach ensures balanced risk management while maximizing potential returns.",
     },
     {
-      question: "How does Optwise Group minimize investment risks?",
+      question: "How does Optwise minimize investment risks?",
       answer:
         "Our expert team employs rigorous due diligence processes, carefully selects investment types, and ensures strategic portfolio management. We utilize advanced risk assessment tools and maintain strict compliance standards, thus significantly reducing financial risks for our investors.",
     },
     {
-      question: "Can I invest with Optwise Group as a beginner?",
+      question: "Can I invest with Optwise as a beginner?",
       answer:
         "Absolutely! We provide tailored investment solutions for both new and experienced investors. Our team guides you through every step of the investment process with expert insights, educational resources, and personalized support to help you build confidence and make informed decisions.",
     },
@@ -115,12 +115,12 @@ const FAQ = () => {
     },
     {
       question:
-        "What makes Optwise Group different from other investment firms?",
+        "What makes Optwise different from other investment firms?",
       answer:
         "We distinguish ourselves through our proven track record of high-performing investment funds, an expert internal management team with decades of experience, and a responsible, long-term investment approach that considers both financial returns and sustainable impact. Our commitment to transparency, compliance, and client service sets us apart in the industry.",
     },
     {
-      question: "How can I get started with Optwise Group?",
+      question: "How can I get started with Optwise?",
       answer:
         "Getting started is simple. Contact us through our website contact form, call our office at 02 9052 0803, or email us at Admin@optwisegroup.com.au. We'll schedule a consultation to understand your investment goals and guide you through the onboarding process with personalized recommendations.",
     },
