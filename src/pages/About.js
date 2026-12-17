@@ -125,7 +125,7 @@ const About = () => {
             transition={{ delay: 0.3, duration: 0.8 }}
           >
             <strong style={{ fontSize: "1.2rem", color: "#fff" }}>
-              Optwise Group
+              Optwise International Investment Group Pty Ltd
             </strong>{" "}
             is a leading independent Australian funds management firm
             specializing in responsible entity, trustee, and investment
@@ -152,7 +152,7 @@ const About = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            As a trusted partner, Optwise Group offers a one-stop solution for
+            As a trusted partner, Optwise offers a one-stop solution for
             fund managers, encompassing responsible entity, and fund
             administration. Our expertise, coupled with a strong focus on risk
             management and regulatory compliance, enables us to provide tailored
@@ -165,7 +165,7 @@ const About = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
-            At Optwise Group, we pride ourselves on our exceptional service,
+            At Optwise, we pride ourselves on our exceptional service,
             deep industry knowledge, and a strong track record of success,
             making us one of the premier funds management firms in Australia.
           </motion.p>
