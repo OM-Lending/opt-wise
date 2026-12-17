@@ -157,7 +157,7 @@ const HomePage = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.8 }}
         >
-          OPTWISE GROUP
+          OPTWISE INTERNATIONAL INVESTMENT GROUP PTY LTD
         </motion.h1>
         <motion.p
           style={professionalStyles.heroText}
